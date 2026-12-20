@@ -9,7 +9,7 @@ on:
 jobs:
   macos:
     name: macOS Universal VST3/AU
-    runs-on: macos-14
+    runs-on: macos-15
     steps:
       - uses: actions/checkout@v4
       - name: Configure
@@ -59,7 +59,7 @@ jobs:
     if: ${{ secrets.AAX_SDK_URL != '' }}
     strategy:
       matrix:
-        os: [macos-14, windows-latest]
+        os: [macos-15, windows-latest]
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4
