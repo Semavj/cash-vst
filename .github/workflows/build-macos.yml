@@ -42,3 +42,27 @@ jobs:
         with:
           name: Cash-VST-Suite-macOS-Universal-zip
           path: dist/Cash-VST-Suite-macOS-Universal.zip
+
+      - name: Build DMG
+        run: |
+          set -euo pipefail
+          rm -rf dmg_stage unzipped
+          mkdir -p dmg_stage unzipped
+          ditto -x -k dist/Cash-VST-Suite-macOS-Universal.zip unzipped
+          root="unzipped/Cash-VST-Suite-macOS-Universal"
+          cp dist/Cash-VST-Suite-macOS-Universal.pkg "dmg_stage/Install Cash VST Suite.pkg"
+          mkdir -p dmg_stage/VST3 dmg_stage/AU
+          ditto "$root/Plugins/VST3" dmg_stage/VST3
+          ditto "$root/Plugins/Components" dmg_stage/AU
+          cp packaging/macos/README-MAC-INSTALL.txt dmg_stage/README-MAC-INSTALL.txt
+          ln -s /Library/Audio/Plug-Ins/VST3 "dmg_stage/VST3 Plug-Ins"
+          ln -s /Library/Audio/Plug-Ins/Components "dmg_stage/AU Components"
+          hdiutil create -volname "Cash VST Suite" -srcfolder dmg_stage -ov -format UDZO dist/Cash-VST-Suite-macOS-Universal.dmg
+          hdiutil verify dist/Cash-VST-Suite-macOS-Universal.dmg
+
+      - name: Upload DMG
+        uses: actions/upload-artifact@v4
+        with:
+          name: Cash-VST-Suite-macOS-Universal-DMG
+          path: dist/Cash-VST-Suite-macOS-Universal.dmg
+          retention-days: 30

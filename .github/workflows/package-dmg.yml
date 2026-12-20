@@ -1,0 +1,66 @@
+name: Cash VST macOS DMG
+
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: "Build run to package"
+        required: false
+        default: "50584769578"
+
+permissions:
+  actions: read
+  contents: read
+
+jobs:
+  dmg:
+    name: Package UDZO DMG
+    runs-on: macos-15
+    steps:
+      - name: Download build artifacts
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_ID: ${{ inputs.run_id }}
+        run: |
+          gh run download "$RUN_ID" --repo "${{ github.repository }}" --dir artifacts
+          ls -laR artifacts
+
+      - name: Stage DMG contents
+        run: |
+          set -euo pipefail
+          zip="$(find artifacts -name 'Cash-VST-Suite-macOS-Universal.zip' | head -n 1)"
+          mkdir -p unzipped dmg_stage
+          ditto -x -k "$zip" unzipped
+          root="$(dirname "$(find unzipped -name 'README-MAC-INSTALL.txt' | head -n 1)")"
+          pkg="$(find unzipped artifacts -name 'Cash-VST-Suite-macOS-Universal.pkg' | head -n 1)"
+          cp "$pkg" "dmg_stage/Install Cash VST Suite.pkg"
+          mkdir -p dmg_stage/VST3 dmg_stage/AU
+          ditto "$root/Plugins/VST3" dmg_stage/VST3
+          ditto "$root/Plugins/Components" dmg_stage/AU
+          cp "$root/README-MAC-INSTALL.txt" dmg_stage/README-MAC-INSTALL.txt
+          ln -s /Library/Audio/Plug-Ins/VST3 "dmg_stage/VST3 Plug-Ins"
+          ln -s /Library/Audio/Plug-Ins/Components "dmg_stage/AU Components"
+          v=$(find dmg_stage/VST3 -maxdepth 1 -name '*.vst3' | wc -l | tr -d ' ')
+          a=$(find dmg_stage/AU -maxdepth 1 -name '*.component' | wc -l | tr -d ' ')
+          echo "VST3=$v AU=$a"
+          test "$v" = 15 && test "$a" = 15
+          ls -la dmg_stage dmg_stage/VST3 dmg_stage/AU
+
+      - name: Create and verify DMG
+        run: |
+          set -euo pipefail
+          hdiutil create -volname "Cash VST Suite" -srcfolder dmg_stage -ov -format UDZO Cash-VST-Suite-macOS-Universal.dmg
+          hdiutil verify Cash-VST-Suite-macOS-Universal.dmg
+          hdiutil imageinfo Cash-VST-Suite-macOS-Universal.dmg | grep -i format || true
+          ls -l Cash-VST-Suite-macOS-Universal.dmg
+          mp=$(mktemp -d)
+          hdiutil attach -nobrowse -readonly -mountpoint "$mp" Cash-VST-Suite-macOS-Universal.dmg
+          ls -la "$mp"
+          hdiutil detach "$mp"
+
+      - name: Upload DMG
+        uses: actions/upload-artifact@v4
+        with:
+          name: Cash-VST-Suite-macOS-Universal-DMG
+          path: Cash-VST-Suite-macOS-Universal.dmg
+          retention-days: 30
