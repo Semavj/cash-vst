@@ -1,0 +1,44 @@
+name: Cash VST macOS Universal
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+
+jobs:
+  macos-universal:
+    name: macOS Universal VST3/AU/Standalone
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Configure
+        run: |
+          cmake -B build -G Xcode \
+            -DCMAKE_OSX_ARCHITECTURES="arm64;x86_64" \
+            -DCMAKE_OSX_DEPLOYMENT_TARGET=11.0 \
+            -DCASH_BUILD_TESTS=ON \
+            -DCASH_BUILD_SNAPSHOTS=OFF
+
+      - name: Build
+        run: cmake --build build --config Release --parallel
+
+      - name: Test
+        run: ctest --test-dir build -C Release --output-on-failure
+
+      - name: Codesign, package installer, and zip
+        run: |
+          chmod +x packaging/macos/build-installer.sh
+          packaging/macos/build-installer.sh build dist
+
+      - name: Upload installer
+        uses: actions/upload-artifact@v4
+        with:
+          name: Cash-VST-Suite-macOS-Universal-pkg
+          path: dist/Cash-VST-Suite-macOS-Universal.pkg
+
+      - name: Upload zip
+        uses: actions/upload-artifact@v4
+        with:
+          name: Cash-VST-Suite-macOS-Universal-zip
+          path: dist/Cash-VST-Suite-macOS-Universal.zip

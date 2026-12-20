@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<installer-gui-script minSpecVersion="2">
+    <title>Cash VST Suite</title>
+    <options customize="never" require-scripts="false" hostArchitectures="arm64,x86_64"/>
+    <domains enable_localSystem="true"/>
+    <volume-check>
+        <allowed-os-versions>
+            <os-version min="11.0"/>
+        </allowed-os-versions>
+    </volume-check>
+    <choices-outline>
+        <line choice="vst3"/>
+        <line choice="au"/>
+        <line choice="apps"/>
+    </choices-outline>
+    <choice id="vst3" title="VST3 Plugins">
+        <pkg-ref id="com.cashaudio.suite.vst3"/>
+    </choice>
+    <choice id="au" title="Audio Unit Plugins">
+        <pkg-ref id="com.cashaudio.suite.au"/>
+    </choice>
+    <choice id="apps" title="Standalone Apps">
+        <pkg-ref id="com.cashaudio.suite.apps"/>
+    </choice>
+    <pkg-ref id="com.cashaudio.suite.vst3" version="1.0.0">CashVST3.pkg</pkg-ref>
+    <pkg-ref id="com.cashaudio.suite.au" version="1.0.0">CashAU.pkg</pkg-ref>
+    <pkg-ref id="com.cashaudio.suite.apps" version="1.0.0">CashApps.pkg</pkg-ref>
+</installer-gui-script>

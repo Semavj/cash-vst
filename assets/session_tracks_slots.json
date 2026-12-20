@@ -1,0 +1,3913 @@
+[
+ {
+  "kind": "Audio",
+  "pos": 267303,
+  "end": 291881,
+  "name": "RECORDING.dup1",
+  "waves_xml_plugins": [],
+  "slots": [
+   {
+    "pos": 267518,
+    "slot": 4,
+    "plugin": "Auto-Tune Pro",
+    "id": "JptrATunZTatelck",
+    "size": 17098,
+    "flag": 65535,
+    "bypass_byte": 90
+   },
+   {
+    "pos": 284695,
+    "slot": 31,
+    "plugin": "Mod Delay III",
+    "id": "Avidmdl3xmm3MD_3",
+    "size": 671,
+    "flag": 65535,
+    "bypass_byte": 90
+   }
+  ],
+  "routes": [
+   [
+    "0x45637",
+    []
+   ],
+   [
+    "0x45925",
+    []
+   ],
+   [
+    "0x45c42",
+    [
+     "VOCAL BUS"
+    ]
+   ],
+   [
+    "0x471a2",
+    [
+     "VOCAL BUS"
+    ]
+   ]
+  ],
+  "current_name": "BLANK",
+  "output": [
+   [
+    [
+     "lw",
+     "VOCAL BUS"
+    ],
+    -144.0
+   ]
+  ],
+  "sends": []
+ },
+ {
+  "kind": "Aux/other",
+  "pos": 291881,
+  "end": 299250,
+  "name": "Click 1",
+  "waves_xml_plugins": [],
+  "slots": [
+   {
+    "pos": 292089,
+    "slot": 11,
+    "plugin": "Click II",
+    "id": "DigiclikCkRTelck",
+    "size": 782,
+    "flag": 6,
+    "bypass_byte": 90
+   }
+  ],
+  "routes": [
+   [
+    "0x47676",
+    []
+   ],
+   [
+    "0x479ed",
+    [
+     "1-2"
+    ]
+   ],
+   [
+    "0x48f2e",
+    [
+     "1-2"
+    ]
+   ]
+  ],
+  "current_name": "Click 1",
+  "output": [
+   [
+    [
+     "1-2"
+    ],
+    -144.0
+   ]
+  ],
+  "sends": []
+ },
+ {
+  "kind": "Aux/other",
+  "pos": 299250,
+  "end": 309914,
+  "name": "Hall",
+  "waves_xml_plugins": [
+   "REQ"
+  ],
+  "slots": [
+   {
+    "pos": 299455,
+    "slot": 51,
+    "plugin": "ValhallaVintageVerb",
+    "id": "oDinvee3jcabelck",
+    "size": 1356,
+    "flag": 28,
+    "bypass_byte": 90
+   },
+   {
+    "pos": 300836,
+    "slot": 40,
+    "plugin": "REQ 4",
+    "id": "ksWVRNEQTS6UXPst",
+    "size": 2723,
+    "flag": 65535,
+    "preset_file": "presets_Hall_REQ_4_0x49724.xml",
+    "preset_name": "",
+    "bypass_byte": 90
+   }
+  ],
+  "routes": [
+   [
+    "0x4957a",
+    []
+   ],
+   [
+    "0x4a036",
+    []
+   ],
+   [
+    "0x4a389",
+    [
+     "ALL EFX"
+    ]
+   ],
+   [
+    "0x4b8d2",
+    [
+     "ALL EFX"
+    ]
+   ]
+  ],
+  "current_name": "Hall",
+  "output": [
+   [
+    [
+     ";Q",
+     "ALL EFX"
+    ],
+    -144.0
+   ]
+  ],
+  "sends": []
+ },
+ {
+  "kind": "Aux/other",
+  "pos": 309914,
+  "end": 324149,
+  "name": "Rap Plate",
+  "waves_xml_plugins": [
+   "TrueVerb"
+  ],
+  "slots": [
+   {
+    "pos": 310124,
+    "slot": 48,
+    "plugin": "TrueVerb",
+    "id": "ksWVRVR3VX6UXPst",
+    "size": 1822,
+    "flag": 65535,
+    "preset_file": "presets_Rap_Plate_TrueVerb_0x4bb6c.xml",
+    "preset_name": "Studio A",
+    "bypass_byte": 90
+   },
+   {
+    "pos": 311953,
+    "slot": 49,
+    "plugin": "UADx Lexicon 224 Digital Reverb",
+    "id": "UADxU39Njcccelck",
+    "size": 5818,
+    "flag": 10,
+    "preset_name": "Vox Plate",
+    "bypass_byte": 90
+   }
+  ],
+  "routes": [
+   [
+    "0x4c0f9",
+    []
+   ],
+   [
+    "0x4d7ba",
+    []
+   ],
+   [
+    "0x4db1f",
+    [
+     "ALL EFX"
+    ]
+   ],
+   [
+    "0x4f06d",
+    [
+     "ALL EFX"
+    ]
+   ]
+  ],
+  "current_name": "Rap Plate",
+  "output": [
+   [
+    [
+     ";Q",
+     "ALL EFX"
+    ],
+    -144.0
+   ]
+  ],
+  "sends": []
+ },
+ {
+  "kind": "Aux/other",
+  "pos": 324149,
+  "end": 332394,
+  "name": "1/2 Delay",
+  "waves_xml_plugins": [
+   "H-Delay"
+  ],
+  "slots": [
+   {
+    "pos": 324359,
+    "slot": 21,
+    "plugin": "H-Delay",
+    "id": "ksWVHBDLJDFUXPst",
+    "size": 1639,
+    "flag": 65535,
+    "preset_file": "presets_1_2_Delay_H-Delay_0x4f307.xml",
+    "preset_name": "",
+    "bypass_byte": 90
+   }
+  ],
+  "routes": [
+   [
+    "0x4f7dd",
+    []
+   ],
+   [
+    "0x4fb54",
+    [
+     "ALL EFX"
+    ]
+   ],
+   [
+    "0x510a2",
+    [
+     "ALL EFX"
+    ]
+   ]
+  ],
+  "current_name": "1/2 Delay",
+  "output": [
+   [
+    [
+     ";Q",
+     "ALL EFX"
+    ],
+    -144.0
+   ]
+  ],
+  "sends": []
+ },
+ {
+  "kind": "Aux/other",
+  "pos": 332394,
+  "end": 344151,
+  "name": "1/4 Delay",
+  "waves_xml_plugins": [
+   "H-Delay",
+   "RComp"
+  ],
+  "slots": [
+   {
+    "pos": 332604,
+    "slot": 21,
+    "plugin": "H-Delay",
+    "id": "ksWVHBDLJDFUXPst",
+    "size": 1641,
+    "flag": 65535,
+    "preset_file": "presets_1_4_Delay_H-Delay_0x5133c.xml",
+    "preset_name": "",
+    "bypass_byte": 90
+   },
+   {
+    "pos": 334252,
+    "slot": 28,
+    "plugin": "Lo-Fi",
+    "id": "DigiLoFiltmoAll ",
+    "size": 554,
+    "flag": 14,
+    "bypass_byte": 90
+   },
+   {
+    "pos": 334831,
+    "slot": 38,
+    "plugin": "RCompressor",
+    "id": "ksWVARCSWTEUXPst",
+    "size": 1547,
+    "flag": 65535,
+    "preset_file": "presets_1_4_Delay_RCompressor_0x51bef.xml",
+    "preset_name": "",
+    "bypass_byte": 90
+   }
+  ],
+  "routes": [
+   [
+    "0x51814",
+    []
+   ],
+   [
+    "0x51a45",
+    []
+   ],
+   [
+    "0x52069",
+    []
+   ],
+   [
+    "0x523aa",
+    [
+     "ALL EFX"
+    ]
+   ],
+   [
+    "0x52a4c",
+    [
+     "Hall"
+    ]
+   ],
+   [
+    "0x53e20",
+    [
+     "ALL EFX"
+    ]
+   ],
+   [
+    "0x53e77",
+    [
+     "Hall"
+    ]
+   ]
+  ],
+  "current_name": "1/4 Delay",
+  "output": [
+   [
+    [
+     ";Q",
+     "ALL EFX"
+    ],
+    -144.0
+   ],
+   [
+    [
+     "Hall"
+    ],
+    -144.0
+   ]
+  ],
+  "sends": []
+ },
+ {
+  "kind": "Aux/other",
+  "pos": 344151,
+  "end": 355110,
+  "name": "1/8 Delay",
+  "waves_xml_plugins": [
+   "H-Delay",
+   "REQ"
+  ],
+  "slots": [
+   {
+    "pos": 344361,
+    "slot": 21,
+    "plugin": "H-Delay",
+    "id": "ksWVHBDLJDFUXPst",
+    "size": 1643,
+    "flag": 65535,
+    "preset_file": "presets_1_8_Delay_H-Delay_0x54129.xml",
+    "preset_name": "",
+    "bypass_byte": 90
+   },
+   {
+    "pos": 346011,
+    "slot": 40,
+    "plugin": "REQ 4",
+    "id": "ksWVRNEQTS6UXPst",
+    "size": 2727,
+    "flag": 65535,
+    "preset_file": "presets_1_8_Delay_REQ_4_0x5479b.xml",
+    "preset_name": "",
+    "bypass_byte": 90
+   }
+  ],
+  "routes": [
+   [
+    "0x54603",
+    []
+   ],
+   [
+    "0x550b1",
+    []
+   ],
+   [
+    "0x55416",
+    [
+     "ALL EFX"
+    ]
+   ],
+   [
+    "0x5695e",
+    [
+     "ALL EFX"
+    ]
+   ]
+  ],
+  "current_name": "1/8 Delay",
+  "output": [
+   [
+    [
+     ";Q",
+     "ALL EFX"
+    ],
+    -144.0
+   ]
+  ],
+  "sends": []
+ },
+ {
+  "kind": "Aux/other",
+  "pos": 355110,
+  "end": 366093,
+  "name": "SLAP DELAY",
+  "waves_xml_plugins": [
+   "H-Delay",
+   "REQ"
+  ],
+  "slots": [
+   {
+    "pos": 355321,
+    "slot": 21,
+    "plugin": "H-Delay",
+    "id": "ksWVHBDLJDFUXPst",
+    "size": 1659,
+    "flag": 65535,
+    "preset_file": "presets_SLAP_DELAY_H-Delay_0x56bf9.xml",
+    "preset_name": "Lo Fi Slap",
+    "bypass_byte": 90
+   },
+   {
+    "pos": 356987,
+    "slot": 40,
+    "plugin": "REQ 4",
+    "id": "ksWVRNEQTS6UXPst",
+    "size": 2727,
+    "flag": 65535,
+    "preset_file": "presets_SLAP_DELAY_REQ_4_0x5727b.xml",
+    "preset_name": "",
+    "bypass_byte": 90
+   }
+  ],
+  "routes": [
+   [
+    "0x570e3",
+    []
+   ],
+   [
+    "0x57b91",
+    []
+   ],
+   [
+    "0x57ef6",
+    [
+     "ALL EFX"
+    ]
+   ],
+   [
+    "0x59445",
+    [
+     "ALL EFX"
+    ]
+   ]
+  ],
+  "current_name": "SLAP DELAY",
+  "output": [
+   [
+    [
+     ";Q",
+     "ALL EFX"
+    ],
+    -144.0
+   ]
+  ],
+  "sends": []
+ },
+ {
+  "kind": "Aux/other",
+  "pos": 366093,
+  "end": 377058,
+  "name": "1/16 dELAY",
+  "waves_xml_plugins": [
+   "H-Delay",
+   "REQ"
+  ],
+  "slots": [
+   {
+    "pos": 366304,
+    "slot": 21,
+    "plugin": "H-Delay",
+    "id": "ksWVHBDLJDFUXPst",
+    "size": 1641,
+    "flag": 65535,
+    "preset_file": "presets_1_16_dELAY_H-Delay_0x596e0.xml",
+    "preset_name": "",
+    "bypass_byte": 90
+   },
+   {
+    "pos": 367952,
+    "slot": 40,
+    "plugin": "REQ 4",
+    "id": "ksWVRNEQTS6UXPst",
+    "size": 2727,
+    "flag": 65535,
+    "preset_file": "presets_1_16_dELAY_REQ_4_0x59d50.xml",
+    "preset_name": "",
+    "bypass_byte": 90
+   }
+  ],
+  "routes": [
+   [
+    "0x59bb8",
+    []
+   ],
+   [
+    "0x5a666",
+    []
+   ],
+   [
+    "0x5a9cb",
+    [
+     "ALL EFX"
+    ]
+   ],
+   [
+    "0x5bf1a",
+    [
+     "ALL EFX"
+    ]
+   ]
+  ],
+  "current_name": "1/16 dELAY",
+  "output": [
+   [
+    [
+     ";Q",
+     "ALL EFX"
+    ],
+    -144.0
+   ]
+  ],
+  "sends": []
+ },
+ {
+  "kind": "Aux/other",
+  "pos": 377058,
+  "end": 385250,
+  "name": "MUSIC",
+  "waves_xml_plugins": [
+   "Smack Attack"
+  ],
+  "slots": [
+   {
+    "pos": 377264,
+    "slot": 43,
+    "plugin": "Smack Attack",
+    "id": "ksWVTRSRVURUXPst",
+    "size": 1596,
+    "flag": 23,
+    "preset_file": "presets_MUSIC_Smack_Attack_0x5c1b0.xml",
+    "preset_name": "",
+    "bypass_byte": 90
+   }
+  ],
+  "routes": [
+   [
+    "0x5c65b",
+    []
+   ],
+   [
+    "0x5c9d2",
+    [
+     "SUBMIX"
+    ]
+   ],
+   [
+    "0x5df1b",
+    [
+     "SUBMIX"
+    ]
+   ]
+  ],
+  "current_name": "MUSIC",
+  "output": [
+   [
+    [
+     "SUBMIX"
+    ],
+    -144.0
+   ]
+  ],
+  "sends": []
+ },
+ {
+  "kind": "Aux/other",
+  "pos": 385250,
+  "end": 394133,
+  "name": "ALL VOCALS",
+  "waves_xml_plugins": [],
+  "slots": [
+   {
+    "pos": 385479,
+    "slot": 0,
+    "plugin": "100 Pound Plugin",
+    "id": "HMDPMidpjcccelck",
+    "size": 842,
+    "flag": 9,
+    "bypass_byte": 90
+   }
+  ],
+  "routes": [
+   [
+    "0x5e380",
+    []
+   ],
+   [
+    "0x5e6e5",
+    [
+     "SUBMIX"
+    ]
+   ],
+   [
+    "0x5eefb",
+    [
+     "Bus 13"
+    ]
+   ],
+   [
+    "0x6015d",
+    [
+     "SUBMIX"
+    ]
+   ],
+   [
+    "0x601b3",
+    [
+     "Bus 13"
+    ]
+   ]
+  ],
+  "current_name": "ALL VOCALS",
+  "output": [
+   [
+    [
+     "SUBMIX"
+    ],
+    -144.0
+   ],
+   [
+    [
+     "An",
+     "iE",
+     "An",
+     "iE",
+     "Bus 13"
+    ],
+    -144.0
+   ]
+  ],
+  "sends": []
+ },
+ {
+  "kind": "Aux/other",
+  "pos": 394133,
+  "end": 402179,
+  "name": "ALL BGV",
+  "waves_xml_plugins": [],
+  "slots": [],
+  "routes": [
+   [
+    "0x60656",
+    [
+     "SUBMIX"
+    ]
+   ],
+   [
+    "0x60e6c",
+    [
+     "Bus 13"
+    ]
+   ],
+   [
+    "0x620cb",
+    [
+     "SUBMIX"
+    ]
+   ],
+   [
+    "0x62121",
+    [
+     "Bus 13"
+    ]
+   ]
+  ],
+  "current_name": "ALL BGV",
+  "output": [
+   [
+    [
+     "SUBMIX"
+    ],
+    -144.0
+   ],
+   [
+    [
+     "An",
+     "iE",
+     "An",
+     "iE",
+     "Bus 13"
+    ],
+    -144.0
+   ]
+  ],
+  "sends": []
+ },
+ {
+  "kind": "Aux/other",
+  "pos": 402179,
+  "end": 410078,
+  "name": "All EFX",
+  "waves_xml_plugins": [
+   "S1 Imager"
+  ],
+  "slots": [
+   {
+    "pos": 402405,
+    "slot": 42,
+    "plugin": "S1 Imager",
+    "id": "ksWVSHUFPUJUXPst",
+    "size": 1299,
+    "flag": 65535,
+    "preset_file": "presets_All_EFX_S1_Imager_0x623e5.xml",
+    "preset_name": "",
+    "bypass_byte": 90
+   }
+  ],
+  "routes": [
+   [
+    "0x62767",
+    []
+   ],
+   [
+    "0x62acc",
+    [
+     "SUBMIX"
+    ]
+   ],
+   [
+    "0x64017",
+    [
+     "SUBMIX"
+    ]
+   ]
+  ],
+  "current_name": "All EFX",
+  "output": [
+   [
+    [
+     "SUBMIX"
+    ],
+    -144.0
+   ]
+  ],
+  "sends": []
+ },
+ {
+  "kind": "Aux/other",
+  "pos": 410078,
+  "end": 423346,
+  "name": "SUBMIX",
+  "waves_xml_plugins": [
+   "L2"
+  ],
+  "slots": [
+   {
+    "pos": 410285,
+    "slot": 0,
+    "plugin": "100 Pound Plugin",
+    "id": "HMDPMidpjcccelck",
+    "size": 856,
+    "flag": 9,
+    "bypass_byte": 90
+   },
+   {
+    "pos": 411148,
+    "slot": 1,
+    "plugin": "2-Track Surgeon",
+    "id": "HMDP2TSGjcccelck",
+    "size": 1730,
+    "flag": 17,
+    "bypass_byte": 90
+   },
+   {
+    "pos": 412885,
+    "slot": 46,
+    "plugin": "The God Particle",
+    "id": "CrdlTgpjjcccelck",
+    "size": 2724,
+    "flag": 16,
+    "bypass_byte": 90
+   },
+   {
+    "pos": 415616,
+    "slot": 26,
+    "plugin": "L2",
+    "id": "ksWVL2  N4OUXPst",
+    "size": 1391,
+    "flag": 65535,
+    "preset_file": "presets_SUBMIX_L2_0x65780.xml",
+    "preset_name": "Hi Res CD Master",
+    "bypass_byte": 90
+   }
+  ],
+  "routes": [
+   [
+    "0x64474",
+    []
+   ],
+   [
+    "0x64b3d",
+    []
+   ],
+   [
+    "0x655e8",
+    []
+   ],
+   [
+    "0x65b5e",
+    []
+   ],
+   [
+    "0x65e9f",
+    [
+     "Out 1-2"
+    ]
+   ],
+   [
+    "0x673ea",
+    [
+     "Out 1-2"
+    ]
+   ]
+  ],
+  "current_name": "SUBMIX",
+  "output": [
+   [
+    [
+     "Out 1-2"
+    ],
+    -144.0
+   ]
+  ],
+  "sends": []
+ },
+ {
+  "kind": "Master",
+  "pos": 423346,
+  "end": 991329,
+  "name": "Master 1",
+  "waves_xml_plugins": [
+   "WLM",
+   "WLM"
+  ],
+  "slots": [
+   {
+    "pos": 423663,
+    "slot": 55,
+    "plugin": "WLM Meter",
+    "id": "ksWVLMGRYNOUXPst",
+    "size": 2194,
+    "flag": 65535,
+    "preset_file": "presets_Master_1_WLM_Meter_0x676ef.xml",
+    "preset_name": "WLM Full Reset",
+    "bypass_byte": 90
+   },
+   {
+    "pos": 425864,
+    "slot": 44,
+    "plugin": "SoundID Reference Plugin",
+    "id": "projPSTjjcccelck",
+    "size": 530503,
+    "flag": 65535,
+    "bypass_byte": 90
+   },
+   {
+    "pos": 956374,
+    "slot": 2,
+    "plugin": "ADPTR MetricAB",
+    "id": "AdptKfbwjcccelck",
+    "size": 31424,
+    "flag": 7,
+    "bypass_byte": 90
+   },
+   {
+    "pos": 987805,
+    "slot": 56,
+    "plugin": "WLM Meter",
+    "id": "ksWVLMGRYYNUXPst",
+    "size": 2199,
+    "flag": 65535,
+    "preset_file": "presets_Master_1_WLM_Meter_0xf129d.xml",
+    "preset_name": "WLM Full Reset",
+    "bypass_byte": 90
+   }
+  ],
+  "routes": [
+   [
+    "0x67df0",
+    []
+   ],
+   [
+    "0xe963e",
+    []
+   ],
+   [
+    "0xf1105",
+    []
+   ],
+   [
+    "0xf19a3",
+    []
+   ],
+   [
+    "0xf1c78",
+    [
+     "Out 1-2"
+    ]
+   ],
+   [
+    "0xf1e99",
+    [
+     "Out 1-2"
+    ]
+   ]
+  ],
+  "current_name": "Master 1",
+  "output": [],
+  "sends": [
+   [
+    [
+     "Out 1-2"
+    ],
+    -144.0
+   ]
+  ]
+ },
+ {
+  "kind": "Audio",
+  "pos": 991329,
+  "end": 1006181,
+  "name": "Filtered Beat.dup1",
+  "waves_xml_plugins": [
+   "OneKnobFilter",
+   "VU Meter"
+  ],
+  "slots": [
+   {
+    "pos": 991557,
+    "slot": 47,
+    "plugin": "Trim",
+    "id": "DigiTrimTR11All ",
+    "size": 538,
+    "flag": 15,
+    "bypass_byte": 90
+   },
+   {
+    "pos": 992103,
+    "slot": 35,
+    "plugin": "OneKnob Filter",
+    "id": "ksWVSCLPTUHUXPst",
+    "size": 1608,
+    "flag": 65535,
+    "preset_file": "presets_Filtered_Beat.dup1_OneKnob_Filter_0xf2367.xml",
+    "preset_name": "",
+    "bypass_byte": 0
+   },
+   {
+    "pos": 993718,
+    "slot": 3,
+    "plugin": "Auto-Key",
+    "id": "AntrAKeyjcccelck",
+    "size": 1285,
+    "flag": 13,
+    "bypass_byte": 90
+   },
+   {
+    "pos": 995010,
+    "slot": 0,
+    "plugin": "100 Pound Plugin",
+    "id": "HMDPMidpjcccelck",
+    "size": 855,
+    "flag": 9,
+    "bypass_byte": 90
+   },
+   {
+    "pos": 995872,
+    "slot": 54,
+    "plugin": "VU Meter",
+    "id": "ksWVVUMRXWOUXPst",
+    "size": 1276,
+    "flag": 65535,
+    "preset_file": "presets_Filtered_Beat.dup1_VU_Meter_0xf3220.xml",
+    "preset_name": "",
+    "bypass_byte": 90
+   },
+   {
+    "pos": 997155,
+    "slot": 1,
+    "plugin": "2-Track Surgeon",
+    "id": "HMDP2TSGjcccelck",
+    "size": 1763,
+    "flag": 17,
+    "bypass_byte": 90
+   },
+   {
+    "pos": 998961,
+    "slot": 24,
+    "plugin": "K-Meter",
+    "id": "MPLGKMTRN__1elck",
+    "size": 690,
+    "flag": 24,
+    "bypass_byte": 90
+   }
+  ],
+  "routes": [
+   [
+    "0xf21ce",
+    []
+   ],
+   [
+    "0xf27a3",
+    []
+   ],
+   [
+    "0xf2d2a",
+    []
+   ],
+   [
+    "0xf3088",
+    []
+   ],
+   [
+    "0xf358b",
+    []
+   ],
+   [
+    "0xf3c75",
+    []
+   ],
+   [
+    "0xf3f52",
+    []
+   ],
+   [
+    "0xf4239",
+    [
+     "{.$",
+     "MUSIC"
+    ]
+   ],
+   [
+    "0xf577c",
+    [
+     "{.$",
+     "MUSIC"
+    ]
+   ]
+  ],
+  "current_name": "2TRACK BEAT",
+  "output": [
+   [
+    [
+     "{.$",
+     "m9",
+     "MUSIC"
+    ],
+    -144.0
+   ]
+  ],
+  "sends": []
+ },
+ {
+  "kind": "Audio",
+  "pos": 1006181,
+  "end": 1015539,
+  "name": "2TRACK BEAT.dup1",
+  "waves_xml_plugins": [
+   "H-Delay"
+  ],
+  "slots": [
+   {
+    "pos": 1006407,
+    "slot": 47,
+    "plugin": "Trim",
+    "id": "DigiTrimTR11All ",
+    "size": 538,
+    "flag": 65535,
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1006953,
+    "slot": 3,
+    "plugin": "Auto-Key",
+    "id": "AntrAKeyjcccelck",
+    "size": 578,
+    "flag": 65535,
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1007538,
+    "slot": 21,
+    "plugin": "H-Delay",
+    "id": "ksWVHBDLJDFUXPst",
+    "size": 1465,
+    "flag": 65535,
+    "preset_file": "presets_2TRACK_BEAT.dup1_H-Delay_0xf5fb2.xml",
+    "preset_name": "",
+    "bypass_byte": 90
+   }
+  ],
+  "routes": [
+   [
+    "0xf5bd0",
+    []
+   ],
+   [
+    "0xf5e1a",
+    []
+   ],
+   [
+    "0xf63da",
+    []
+   ],
+   [
+    "0xf672d",
+    [
+     "{.$",
+     "MUSIC"
+    ]
+   ],
+   [
+    "0xf7c70",
+    [
+     "{.$",
+     "MUSIC"
+    ]
+   ]
+  ],
+  "current_name": "2TRACKDLY.1.1",
+  "output": [
+   [
+    [
+     "{.$",
+     "m9",
+     "MUSIC"
+    ],
+    -144.0
+   ]
+  ],
+  "sends": []
+ },
+ {
+  "kind": "Audio",
+  "pos": 1015539,
+  "end": 1025830,
+  "name": "",
+  "waves_xml_plugins": [],
+  "slots": [
+   {
+    "pos": 1015758,
+    "slot": 0,
+    "plugin": "100 Pound Plugin",
+    "id": "HMDPMidpjcccelck",
+    "size": 855,
+    "flag": 9,
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1016692,
+    "slot": 46,
+    "plugin": "The God Particle",
+    "id": "CrdlTgpjjcccelck",
+    "size": 2672,
+    "flag": 16,
+    "bypass_byte": 90
+   }
+  ],
+  "routes": [
+   [
+    "0xf8194",
+    []
+   ],
+   [
+    "0xf8c53",
+    []
+   ],
+   [
+    "0xf8f5e",
+    [
+     "SUBMIX"
+    ]
+   ],
+   [
+    "0xfa4a2",
+    [
+     "SUBMIX"
+    ]
+   ]
+  ],
+  "current_name": "Ice Sound Effects",
+  "output": [
+   [
+    [
+     "SUBMIX"
+    ],
+    -144.0
+   ]
+  ],
+  "sends": []
+ },
+ {
+  "kind": "Audio",
+  "pos": 1025830,
+  "end": 1033461,
+  "name": "",
+  "waves_xml_plugins": [],
+  "slots": [
+   {
+    "pos": 1026049,
+    "slot": 0,
+    "plugin": "100 Pound Plugin",
+    "id": "HMDPMidpjcccelck",
+    "size": 856,
+    "flag": 9,
+    "bypass_byte": 90
+   }
+  ],
+  "routes": [
+   [
+    "0xfa9c8",
+    []
+   ],
+   [
+    "0xfad2d",
+    [
+     "SUBMIX"
+    ]
+   ],
+   [
+    "0xfc271",
+    [
+     "SUBMIX"
+    ]
+   ]
+  ],
+  "current_name": "Kuz Talk ",
+  "output": [
+   [
+    [
+     "SUBMIX"
+    ],
+    -144.0
+   ]
+  ],
+  "sends": []
+ },
+ {
+  "kind": "Audio",
+  "pos": 1033461,
+  "end": 1069215,
+  "name": "Adlib A.dup2",
+  "waves_xml_plugins": [
+   "Vocal Bender",
+   "H-Delay",
+   "REQ",
+   "PS XSplit",
+   "MetaFlanger"
+  ],
+  "slots": [
+   {
+    "pos": 1033674,
+    "slot": 6,
+    "plugin": "AutoTune",
+    "id": "AntrCoretmNRelck",
+    "size": 1788,
+    "flag": 65535,
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1035469,
+    "slot": 53,
+    "plugin": "Vocal Bender",
+    "id": "ksWVVSHTXUJOXPst",
+    "size": 15202,
+    "flag": 65535,
+    "preset_file": "presets_Adlib_A.dup2_Vocal_Bender_0xfcccd.xml",
+    "preset_name": "Full Reset",
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1050678,
+    "slot": 20,
+    "plugin": "H-Delay",
+    "id": "ksWVHBDLJDFZXPst",
+    "size": 1641,
+    "flag": 65535,
+    "preset_file": "presets_Adlib_A.dup2_H-Delay_0x100836.xml",
+    "preset_name": "",
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1052326,
+    "slot": 28,
+    "plugin": "Lo-Fi",
+    "id": "DigiLoFiltmoAll ",
+    "size": 554,
+    "flag": 65535,
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1052905,
+    "slot": 40,
+    "plugin": "REQ 4",
+    "id": "ksWVRNEQTS6UXPst",
+    "size": 2727,
+    "flag": 65535,
+    "preset_file": "presets_Adlib_A.dup2_REQ_4_0x1010e9.xml",
+    "preset_name": "",
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1055639,
+    "slot": 37,
+    "plugin": "PS22 XSplit",
+    "id": "ksWVPSSPRUZUXPst",
+    "size": 1484,
+    "flag": 65535,
+    "preset_file": "presets_Adlib_A.dup2_PS22_XSplit_0x101b97.xml",
+    "preset_name": "",
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1057130,
+    "slot": 30,
+    "plugin": "MetaFlanger",
+    "id": "ksWVFLNGHNPUXPst",
+    "size": 1433,
+    "flag": 20,
+    "preset_file": "presets_Adlib_A.dup2_MetaFlanger_0x10216a.xml",
+    "preset_name": "",
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1058570,
+    "slot": 51,
+    "plugin": "ValhallaVintageVerb",
+    "id": "oDinvee3jcabelck",
+    "size": 1356,
+    "flag": 28,
+    "bypass_byte": 90
+   }
+  ],
+  "routes": [
+   [
+    "0xfcb35",
+    []
+   ],
+   [
+    "0x10069e",
+    []
+   ],
+   [
+    "0x100d0e",
+    []
+   ],
+   [
+    "0x100f3f",
+    []
+   ],
+   [
+    "0x1019ff",
+    []
+   ],
+   [
+    "0x101fd2",
+    []
+   ],
+   [
+    "0x102572",
+    []
+   ],
+   [
+    "0x102ac5",
+    []
+   ],
+   [
+    "0x102dac",
+    [
+     "EFXX"
+    ]
+   ],
+   [
+    "0x10344b",
+    [
+     "1/4"
+    ]
+   ],
+   [
+    "0x103ae7",
+    [
+     "Hall"
+    ]
+   ],
+   [
+    "0x104d3d",
+    [
+     "EFXX"
+    ]
+   ],
+   [
+    "0x104d91",
+    [
+     "1/4"
+    ]
+   ],
+   [
+    "0x104de4",
+    [
+     "Hall"
+    ]
+   ]
+  ],
+  "current_name": "1/2 Delay Throw",
+  "output": [
+   [
+    [
+     "EFXX"
+    ],
+    -144.0
+   ],
+   [
+    [
+     "1/4"
+    ],
+    -144.0
+   ],
+   [
+    [
+     "Hall"
+    ],
+    -144.0
+   ]
+  ],
+  "sends": []
+ },
+ {
+  "kind": "Audio",
+  "pos": 1069215,
+  "end": 1089220,
+  "name": "Delay Throw.dup1",
+  "waves_xml_plugins": [
+   "H-Delay",
+   "REQ",
+   "PS XSplit",
+   "MetaFlanger"
+  ],
+  "slots": [
+   {
+    "pos": 1069432,
+    "slot": 6,
+    "plugin": "AutoTune",
+    "id": "AntrCoretmNRelck",
+    "size": 1788,
+    "flag": 65535,
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1071227,
+    "slot": 20,
+    "plugin": "H-Delay",
+    "id": "ksWVHBDLJDFZXPst",
+    "size": 1641,
+    "flag": 65535,
+    "preset_file": "presets_Delay_Throw.dup1_H-Delay_0x10587b.xml",
+    "preset_name": "",
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1072929,
+    "slot": 40,
+    "plugin": "REQ 4",
+    "id": "ksWVRNEQTS6UXPst",
+    "size": 2727,
+    "flag": 65535,
+    "preset_file": "presets_Delay_Throw.dup1_REQ_4_0x105f21.xml",
+    "preset_name": "",
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1075681,
+    "slot": 37,
+    "plugin": "PS22 XSplit",
+    "id": "ksWVPSSPRUZUXPst",
+    "size": 1484,
+    "flag": 65535,
+    "preset_file": "presets_Delay_Throw.dup1_PS22_XSplit_0x1069e1.xml",
+    "preset_name": "",
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1077172,
+    "slot": 30,
+    "plugin": "MetaFlanger",
+    "id": "ksWVFLNGHNPUXPst",
+    "size": 1414,
+    "flag": 20,
+    "preset_file": "presets_Delay_Throw.dup1_MetaFlanger_0x106fb4.xml",
+    "preset_name": "",
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1078593,
+    "slot": 51,
+    "plugin": "ValhallaVintageVerb",
+    "id": "oDinvee3jcabelck",
+    "size": 1356,
+    "flag": 28,
+    "bypass_byte": 90
+   }
+  ],
+  "routes": [
+   [
+    "0x1056e3",
+    []
+   ],
+   [
+    "0x105d53",
+    []
+   ],
+   [
+    "0x106837",
+    []
+   ],
+   [
+    "0x106e1c",
+    []
+   ],
+   [
+    "0x1073a9",
+    []
+   ],
+   [
+    "0x1078fc",
+    []
+   ],
+   [
+    "0x107bd1",
+    [
+     "EFXX"
+    ]
+   ],
+   [
+    "0x108270",
+    [
+     "1/4"
+    ]
+   ],
+   [
+    "0x10890c",
+    [
+     "Hall"
+    ]
+   ],
+   [
+    "0x109b62",
+    [
+     "EFXX"
+    ]
+   ],
+   [
+    "0x109bb6",
+    [
+     "1/4"
+    ]
+   ],
+   [
+    "0x109c09",
+    [
+     "Hall"
+    ]
+   ]
+  ],
+  "current_name": "1/4 Delay Throw.dup1",
+  "output": [
+   [
+    [
+     "EFXX"
+    ],
+    -144.0
+   ],
+   [
+    [
+     "1/4"
+    ],
+    -144.0
+   ],
+   [
+    [
+     "Hall"
+    ],
+    -144.0
+   ]
+  ],
+  "sends": []
+ },
+ {
+  "kind": "Audio",
+  "pos": 1089220,
+  "end": 1147004,
+  "name": "VerseAdlibs.dup1",
+  "waves_xml_plugins": [
+   "REQ",
+   "PS XSplit",
+   "Doubler"
+  ],
+  "slots": [
+   {
+    "pos": 1089437,
+    "slot": 6,
+    "plugin": "AutoTune",
+    "id": "AntrCoretmNRelck",
+    "size": 1788,
+    "flag": 65535,
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1091232,
+    "slot": 52,
+    "plugin": "Virtual Mix Rack",
+    "id": "SlDgVMXRVMXRenck",
+    "size": 35310,
+    "flag": 2,
+    "preset_name": "./Default",
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1126549,
+    "slot": 15,
+    "plugin": "EchoBoy",
+    "id": "WM  SToyECH7pset",
+    "size": 2667,
+    "flag": 3,
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1129223,
+    "slot": 28,
+    "plugin": "Lo-Fi",
+    "id": "DigiLoFiltmoAll ",
+    "size": 554,
+    "flag": 14,
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1129802,
+    "slot": 40,
+    "plugin": "REQ 4",
+    "id": "ksWVRNEQTS6UXPst",
+    "size": 2746,
+    "flag": 65535,
+    "preset_file": "presets_VerseAdlibs.dup1_REQ_4_0x113d4a.xml",
+    "preset_name": "",
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1132555,
+    "slot": 17,
+    "plugin": "EQ3 1-Band",
+    "id": "Digi1be31esrelck",
+    "size": 638,
+    "flag": 65535,
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1133200,
+    "slot": 37,
+    "plugin": "PS22 XSplit",
+    "id": "ksWVPSSPRUZUXPst",
+    "size": 1484,
+    "flag": 65535,
+    "preset_file": "presets_VerseAdlibs.dup1_PS22_XSplit_0x114a90.xml",
+    "preset_name": "",
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1134691,
+    "slot": 51,
+    "plugin": "ValhallaVintageVerb",
+    "id": "oDinvee3jcabelck",
+    "size": 1343,
+    "flag": 28,
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1136041,
+    "slot": 14,
+    "plugin": "Doubler2",
+    "id": "ksWVWDBLYF4UXPst",
+    "size": 1692,
+    "flag": 65535,
+    "preset_file": "presets_VerseAdlibs.dup1_Doubler2_0x1155a9.xml",
+    "preset_name": "Dark Fader",
+    "bypass_byte": 90
+   }
+  ],
+  "routes": [
+   [
+    "0x10a508",
+    []
+   ],
+   [
+    "0x112efd",
+    []
+   ],
+   [
+    "0x11396f",
+    []
+   ],
+   [
+    "0x113ba0",
+    []
+   ],
+   [
+    "0x114673",
+    []
+   ],
+   [
+    "0x1148f8",
+    []
+   ],
+   [
+    "0x114ecb",
+    []
+   ],
+   [
+    "0x115411",
+    []
+   ],
+   [
+    "0x115ab4",
+    []
+   ],
+   [
+    "0x115d89",
+    [
+     "EFXX"
+    ]
+   ],
+   [
+    "0x116428",
+    [
+     "1/4"
+    ]
+   ],
+   [
+    "0x116ac4",
+    [
+     "Hall"
+    ]
+   ],
+   [
+    "0x117d1a",
+    [
+     "EFXX"
+    ]
+   ],
+   [
+    "0x117d6e",
+    [
+     "1/4"
+    ]
+   ],
+   [
+    "0x117dc1",
+    [
+     "Hall"
+    ]
+   ]
+  ],
+  "current_name": "1/8   PingpongThrow",
+  "output": [
+   [
+    [
+     "EFXX"
+    ],
+    -144.0
+   ],
+   [
+    [
+     "1/4"
+    ],
+    -144.0
+   ],
+   [
+    [
+     "Hall"
+    ],
+    -144.0
+   ]
+  ],
+  "sends": []
+ },
+ {
+  "kind": "Audio",
+  "pos": 1147004,
+  "end": 1163939,
+  "name": "Delay Throw.dup2",
+  "waves_xml_plugins": [
+   "REQ",
+   "RDeEsser"
+  ],
+  "slots": [
+   {
+    "pos": 1147221,
+    "slot": 6,
+    "plugin": "AutoTune",
+    "id": "AntrCoretmNRelck",
+    "size": 1788,
+    "flag": 65535,
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1149034,
+    "slot": 50,
+    "plugin": "ValhallaVintageVerb",
+    "id": "oDinvee3jcaaelck",
+    "size": 1356,
+    "flag": 27,
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1150433,
+    "slot": 40,
+    "plugin": "REQ 4",
+    "id": "ksWVRNEQTS6UXPst",
+    "size": 2727,
+    "flag": 65535,
+    "preset_file": "presets_Delay_Throw.dup2_REQ_4_0x118de1.xml",
+    "preset_name": "",
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1153167,
+    "slot": 39,
+    "plugin": "RDeEsser",
+    "id": "ksWVRDESTFUUXPst",
+    "size": 1447,
+    "flag": 65535,
+    "preset_file": "presets_Delay_Throw.dup2_RDeEsser_0x11988f.xml",
+    "preset_name": "",
+    "bypass_byte": 90
+   }
+  ],
+  "routes": [
+   [
+    "0x1186c0",
+    []
+   ],
+   [
+    "0x118c25",
+    []
+   ],
+   [
+    "0x1196f7",
+    []
+   ],
+   [
+    "0x119ca5",
+    []
+   ],
+   [
+    "0x119fb0",
+    [
+     "EFXX"
+    ]
+   ],
+   [
+    "0x11a64f",
+    [
+     "1/4"
+    ]
+   ],
+   [
+    "0x11aceb",
+    [
+     "Hall"
+    ]
+   ],
+   [
+    "0x11bf41",
+    [
+     "EFXX"
+    ]
+   ],
+   [
+    "0x11bf95",
+    [
+     "1/4"
+    ]
+   ],
+   [
+    "0x11bfe8",
+    [
+     "Hall"
+    ]
+   ]
+  ],
+  "current_name": "VERB Throw 1",
+  "output": [
+   [
+    [
+     "EFXX"
+    ],
+    -144.0
+   ],
+   [
+    [
+     "1/4"
+    ],
+    -144.0
+   ],
+   [
+    [
+     "Hall"
+    ],
+    -144.0
+   ]
+  ],
+  "sends": []
+ },
+ {
+  "kind": "Audio",
+  "pos": 1163939,
+  "end": 1195771,
+  "name": "vERB Throw.dup1",
+  "waves_xml_plugins": [
+   "REQ"
+  ],
+  "slots": [
+   {
+    "pos": 1164155,
+    "slot": 6,
+    "plugin": "AutoTune",
+    "id": "AntrCoretmNRelck",
+    "size": 1788,
+    "flag": 65535,
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1165950,
+    "slot": 16,
+    "plugin": "EchoBoy",
+    "id": "WM  SToyFXR7pset",
+    "size": 17690,
+    "flag": 8,
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1183701,
+    "slot": 40,
+    "plugin": "REQ 4",
+    "id": "ksWVRNEQTS6UXPst",
+    "size": 2727,
+    "flag": 65535,
+    "preset_file": "presets_vERB_Throw.dup1_REQ_4_0x120fd5.xml",
+    "preset_name": "",
+    "bypass_byte": 90
+   }
+  ],
+  "routes": [
+   [
+    "0x11c8e6",
+    []
+   ],
+   [
+    "0x120e07",
+    []
+   ],
+   [
+    "0x1218eb",
+    []
+   ],
+   [
+    "0x121c08",
+    [
+     "EFXX"
+    ]
+   ],
+   [
+    "0x1222a7",
+    [
+     "1/4"
+    ]
+   ],
+   [
+    "0x122943",
+    [
+     "Hall"
+    ]
+   ],
+   [
+    "0x123b99",
+    [
+     "EFXX"
+    ]
+   ],
+   [
+    "0x123bed",
+    [
+     "1/4"
+    ]
+   ],
+   [
+    "0x123c40",
+    [
+     "Hall"
+    ]
+   ]
+  ],
+  "current_name": "V ERB THORW 2",
+  "output": [
+   [
+    [
+     "EFXX"
+    ],
+    -144.0
+   ],
+   [
+    [
+     "1/4"
+    ],
+    -144.0
+   ],
+   [
+    [
+     "Hall"
+    ],
+    -144.0
+   ]
+  ],
+  "sends": []
+ },
+ {
+  "kind": "Audio",
+  "pos": 1195771,
+  "end": 1204963,
+  "name": "RR",
+  "waves_xml_plugins": [],
+  "slots": [
+   {
+    "pos": 1195974,
+    "slot": 7,
+    "plugin": "AutoTune",
+    "id": "AntrCoretmN2elck",
+    "size": 1788,
+    "flag": 65535,
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1197769,
+    "slot": 17,
+    "plugin": "EQ3 1-Band",
+    "id": "Digi1be31esrelck",
+    "size": 638,
+    "flag": 12,
+    "bypass_byte": 90
+   }
+  ],
+  "routes": [
+   [
+    "0x124531",
+    []
+   ],
+   [
+    "0x1247b6",
+    []
+   ],
+   [
+    "0x124b1b",
+    [
+     "SUBMIX"
+    ]
+   ],
+   [
+    "0x12605f",
+    [
+     "SUBMIX"
+    ]
+   ]
+  ],
+  "current_name": "REV VERB",
+  "output": [
+   [
+    [
+     "SUBMIX"
+    ],
+    -144.0
+   ]
+  ],
+  "sends": []
+ },
+ {
+  "kind": "Audio",
+  "pos": 1204963,
+  "end": 1211569,
+  "name": "PLAYLIST",
+  "waves_xml_plugins": [],
+  "slots": [],
+  "routes": [],
+  "current_name": "PLAYLIST",
+  "output": [
+   [
+    [],
+    -144.0
+   ]
+  ],
+  "sends": []
+ },
+ {
+  "kind": "Aux/other",
+  "pos": 1211569,
+  "end": 1313552,
+  "name": "RECORD BUS",
+  "waves_xml_plugins": [
+   "NS1",
+   "DeEsser",
+   "CLA-2A",
+   "C4",
+   "RComp"
+  ],
+  "slots": [
+   {
+    "pos": 1211780,
+    "slot": 34,
+    "plugin": "NS1",
+    "id": "ksWVANS1CPUUXPst",
+    "size": 3952,
+    "flag": 65535,
+    "preset_file": "presets_RECORD_BUS_NS1_0x127d84.xml",
+    "preset_name": "",
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1215739,
+    "slot": 19,
+    "plugin": "EQ3 7-Band",
+    "id": "Digi47e37esrelck",
+    "size": 1066,
+    "flag": 26,
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1216812,
+    "slot": 12,
+    "plugin": "DeEsser",
+    "id": "ksWVDESRFUCUXPst",
+    "size": 1319,
+    "flag": 65535,
+    "preset_file": "presets_RECORD_BUS_DeEsser_0x12912c.xml",
+    "preset_name": "",
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1218138,
+    "slot": 23,
+    "plugin": "Inf EQ",
+    "id": "SlDgInfEInfEenck",
+    "size": 69458,
+    "flag": 5,
+    "preset_name": "11. Effects/SmartPhone 1",
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1287603,
+    "slot": 9,
+    "plugin": "CLA-2A",
+    "id": "ksWVLA2ANC4UXPst",
+    "size": 6030,
+    "flag": 65535,
+    "preset_file": "presets_RECORD_BUS_CLA-2A_0x13a5b3.xml",
+    "preset_name": "Start Me Up",
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1293640,
+    "slot": 8,
+    "plugin": "C4",
+    "id": "ksWVRMBCFGSUXPst",
+    "size": 1858,
+    "flag": 18,
+    "preset_file": "presets_RECORD_BUS_C4_0x13bd48.xml",
+    "preset_name": "",
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1295505,
+    "slot": 38,
+    "plugin": "RCompressor",
+    "id": "ksWVARCSWTEUXPst",
+    "size": 1586,
+    "flag": 65535,
+    "preset_file": "presets_RECORD_BUS_RCompressor_0x13c491.xml",
+    "preset_name": "Bainz Vocal Pre",
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1297098,
+    "slot": 29,
+    "plugin": "Maag EQ4",
+    "id": "brwxMEQ4RTSTbxck",
+    "size": 750,
+    "flag": 22,
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1297855,
+    "slot": 33,
+    "plugin": "Noveltech Vocal Enhancer",
+    "id": "brwxNTVERTSTbxck",
+    "size": 806,
+    "flag": 19,
+    "bypass_byte": 90
+   }
+  ],
+  "routes": [
+   [
+    "0x128b63",
+    []
+   ],
+   [
+    "0x128f94",
+    []
+   ],
+   [
+    "0x1294c2",
+    []
+   ],
+   [
+    "0x13a41b",
+    []
+   ],
+   [
+    "0x13bbb0",
+    []
+   ],
+   [
+    "0x13c2f9",
+    []
+   ],
+   [
+    "0x13c932",
+    []
+   ],
+   [
+    "0x13cc27",
+    []
+   ],
+   [
+    "0x13cf54",
+    []
+   ],
+   [
+    "0x13d23b",
+    [
+     "ALL VOCALS"
+    ]
+   ],
+   [
+    "0x13d8e0",
+    [
+     "Hall"
+    ]
+   ],
+   [
+    "0x13df7d",
+    [
+     "Rap Plate"
+    ]
+   ],
+   [
+    "0x13e61f",
+    [
+     "1/4 Delay"
+    ]
+   ],
+   [
+    "0x13ecc1",
+    [
+     "1/8"
+    ]
+   ],
+   [
+    "0x13f35d",
+    [
+     "SLAP DELAY"
+    ]
+   ],
+   [
+    "0x13fb75",
+    [
+     "RECORD PCOMP"
+    ]
+   ],
+   [
+    "0x140694",
+    [
+     "ALL VOCALS"
+    ]
+   ],
+   [
+    "0x1406ee",
+    [
+     "Hall"
+    ]
+   ],
+   [
+    "0x140742",
+    [
+     "Rap Plate"
+    ]
+   ],
+   [
+    "0x14079b",
+    [
+     "1/4 Delay"
+    ]
+   ],
+   [
+    "0x1407f4",
+    [
+     "1/8"
+    ]
+   ],
+   [
+    "0x140847",
+    [
+     "SLAP DELAY"
+    ]
+   ],
+   [
+    "0x1408a1",
+    [
+     "RECORD PCOMP"
+    ]
+   ]
+  ],
+  "current_name": "RECORD BUS",
+  "output": [
+   [
+    [
+     "eM",
+     "ALL VOCALS"
+    ],
+    -144.0
+   ],
+   [
+    [
+     "Hall"
+    ],
+    -144.0
+   ],
+   [
+    [
+     "Rap Plate"
+    ],
+    -144.0
+   ],
+   [
+    [
+     "rx",
+     "1/4 Delay"
+    ],
+    -144.0
+   ],
+   [
+    [
+     "1/8"
+    ],
+    -144.0
+   ],
+   [
+    [
+     "SLAP DELAY"
+    ],
+    -144.0
+   ],
+   [
+    [
+     "RECORD PCOMP"
+    ],
+    -144.0
+   ]
+  ],
+  "sends": []
+ },
+ {
+  "kind": "Aux/other",
+  "pos": 1313552,
+  "end": 1324832,
+  "name": "RECORD PCOMP",
+  "waves_xml_plugins": [
+   "CLA-76",
+   "L1"
+  ],
+  "slots": [
+   {
+    "pos": 1313774,
+    "slot": 47,
+    "plugin": "Trim",
+    "id": "DigiTrimTR11All ",
+    "size": 538,
+    "flag": 15,
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1314320,
+    "slot": 10,
+    "plugin": "CLA-76",
+    "id": "ksWV117698EUXPst",
+    "size": 2822,
+    "flag": 65535,
+    "preset_file": "presets_RECORD_PCOMP_CLA-76_0x140e10.xml",
+    "preset_name": "Start Me Up",
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1317149,
+    "slot": 25,
+    "plugin": "L1 limiter",
+    "id": "ksWVL1  N3EUXPst",
+    "size": 1314,
+    "flag": 65535,
+    "preset_file": "presets_RECORD_PCOMP_L1_limiter_0x14191d.xml",
+    "preset_name": "",
+    "bypass_byte": 90
+   }
+  ],
+  "routes": [
+   [
+    "0x140c77",
+    []
+   ],
+   [
+    "0x141785",
+    []
+   ],
+   [
+    "0x141cae",
+    []
+   ],
+   [
+    "0x142001",
+    [
+     "ALL VOCALS"
+    ]
+   ],
+   [
+    "0x143555",
+    [
+     "ALL VOCALS"
+    ]
+   ]
+  ],
+  "current_name": "RECORD PCOMP",
+  "output": [
+   [
+    [
+     "eM",
+     "ALL VOCALS"
+    ],
+    -144.0
+   ]
+  ],
+  "sends": []
+ },
+ {
+  "kind": "Audio",
+  "pos": 1324832,
+  "end": 1362048,
+  "name": "HookLead.dup1",
+  "waves_xml_plugins": [],
+  "slots": [
+   {
+    "pos": 1325046,
+    "slot": 6,
+    "plugin": "AutoTune",
+    "id": "AntrCoretmNRelck",
+    "size": 1788,
+    "flag": 65535,
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1326841,
+    "slot": 52,
+    "plugin": "Virtual Mix Rack",
+    "id": "SlDgVMXRVMXRenck",
+    "size": 27978,
+    "flag": 2,
+    "preset_name": "./Default",
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1354880,
+    "slot": 31,
+    "plugin": "Mod Delay III",
+    "id": "Avidmdl3xmm3MD_3",
+    "size": 671,
+    "flag": 65535,
+    "bypass_byte": 90
+   }
+  ],
+  "routes": [
+   [
+    "0x143d61",
+    []
+   ],
+   [
+    "0x14aab2",
+    []
+   ],
+   [
+    "0x14ad8e",
+    []
+   ],
+   [
+    "0x14b0ab",
+    [
+     "VOCAL BUS"
+    ]
+   ],
+   [
+    "0x14c5f9",
+    [
+     "VOCAL BUS"
+    ]
+   ]
+  ],
+  "current_name": "RECORDING",
+  "output": [
+   [
+    [
+     "lw",
+     "VOCAL BUS"
+    ],
+    -144.0
+   ]
+  ],
+  "sends": []
+ },
+ {
+  "kind": "Audio",
+  "pos": 1362048,
+  "end": 1371831,
+  "name": "Audio 1",
+  "waves_xml_plugins": [],
+  "slots": [
+   {
+    "pos": 1362256,
+    "slot": 6,
+    "plugin": "AutoTune",
+    "id": "AntrCoretmNRelck",
+    "size": 1788,
+    "flag": 65535,
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1364051,
+    "slot": 27,
+    "plugin": "Lo-Fi",
+    "id": "DigiLoFiltmoAll ",
+    "size": 554,
+    "flag": 25,
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1364666,
+    "slot": 31,
+    "plugin": "Mod Delay III",
+    "id": "Avidmdl3xmm3MD_3",
+    "size": 671,
+    "flag": 65535,
+    "bypass_byte": 90
+   }
+  ],
+  "routes": [
+   [
+    "0x14cebb",
+    []
+   ],
+   [
+    "0x14d0ec",
+    []
+   ],
+   [
+    "0x14d3c8",
+    []
+   ],
+   [
+    "0x14d6e5",
+    [
+     "VOCAL BUS"
+    ]
+   ],
+   [
+    "0x14ec2c",
+    [
+     "VOCAL BUS"
+    ]
+   ]
+  ],
+  "current_name": "HookLead",
+  "output": [
+   [
+    [
+     "lw",
+     "VOCAL BUS"
+    ],
+    -144.0
+   ]
+  ],
+  "sends": []
+ },
+ {
+  "kind": "Audio",
+  "pos": 1371831,
+  "end": 1381620,
+  "name": "HookLead.dup1",
+  "waves_xml_plugins": [],
+  "slots": [
+   {
+    "pos": 1372045,
+    "slot": 6,
+    "plugin": "AutoTune",
+    "id": "AntrCoretmNRelck",
+    "size": 1788,
+    "flag": 65535,
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1373840,
+    "slot": 27,
+    "plugin": "Lo-Fi",
+    "id": "DigiLoFiltmoAll ",
+    "size": 554,
+    "flag": 25,
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1374455,
+    "slot": 31,
+    "plugin": "Mod Delay III",
+    "id": "Avidmdl3xmm3MD_3",
+    "size": 671,
+    "flag": 65535,
+    "bypass_byte": 90
+   }
+  ],
+  "routes": [
+   [
+    "0x14f4f8",
+    []
+   ],
+   [
+    "0x14f729",
+    []
+   ],
+   [
+    "0x14fa05",
+    []
+   ],
+   [
+    "0x14fd22",
+    [
+     "VOCAL BUS"
+    ]
+   ],
+   [
+    "0x151269",
+    [
+     "VOCAL BUS"
+    ]
+   ]
+  ],
+  "current_name": "HookLead.dup1",
+  "output": [
+   [
+    [
+     "lw",
+     "VOCAL BUS"
+    ],
+    -144.0
+   ]
+  ],
+  "sends": []
+ },
+ {
+  "kind": "Audio",
+  "pos": 1381620,
+  "end": 1464547,
+  "name": "HookLead.dup4",
+  "waves_xml_plugins": [
+   "Doubler"
+  ],
+  "slots": [
+   {
+    "pos": 1381834,
+    "slot": 6,
+    "plugin": "AutoTune",
+    "id": "AntrCoretmNRelck",
+    "size": 1788,
+    "flag": 65535,
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1383629,
+    "slot": 27,
+    "plugin": "Lo-Fi",
+    "id": "DigiLoFiltmoAll ",
+    "size": 554,
+    "flag": 11,
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1384190,
+    "slot": 22,
+    "plugin": "Inf EQ",
+    "id": "SlDgInfEInfEenck",
+    "size": 69458,
+    "flag": 1,
+    "preset_name": "11. Effects/SmartPhone 1",
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1453673,
+    "slot": 13,
+    "plugin": "Doubler2",
+    "id": "ksWVWDBLYF4ZXPst",
+    "size": 1692,
+    "flag": 65535,
+    "preset_file": "presets_HookLead.dup4_Doubler2_0x162e69.xml",
+    "preset_name": "Dark Fader",
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1455372,
+    "slot": 32,
+    "plugin": "Mod Delay III",
+    "id": "Avidmdl3xmm3MD_3",
+    "size": 671,
+    "flag": 65535,
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1456050,
+    "slot": 36,
+    "plugin": "Pitch II",
+    "id": "DigiPishmsPiPiII",
+    "size": 670,
+    "flag": 65535,
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1456745,
+    "slot": 51,
+    "plugin": "ValhallaVintageVerb",
+    "id": "oDinvee3jcabelck",
+    "size": 1357,
+    "flag": 28,
+    "bypass_byte": 90
+   }
+  ],
+  "routes": [
+   [
+    "0x151b35",
+    []
+   ],
+   [
+    "0x151d66",
+    []
+   ],
+   [
+    "0x162cbf",
+    []
+   ],
+   [
+    "0x163374",
+    []
+   ],
+   [
+    "0x16361a",
+    []
+   ],
+   [
+    "0x1638bf",
+    []
+   ],
+   [
+    "0x163e25",
+    []
+   ],
+   [
+    "0x16410c",
+    [
+     "VOCAL BUS"
+    ]
+   ],
+   [
+    "0x165653",
+    [
+     "VOCAL BUS"
+    ]
+   ]
+  ],
+  "current_name": "PitchShift FX",
+  "output": [
+   [
+    [
+     "lw",
+     "VOCAL BUS"
+    ],
+    -144.0
+   ]
+  ],
+  "sends": []
+ },
+ {
+  "kind": "Aux/other",
+  "pos": 1464547,
+  "end": 1567804,
+  "name": "Vocal Bus",
+  "waves_xml_plugins": [
+   "NS1",
+   "DeEsser",
+   "CLA-2A",
+   "C4",
+   "RComp",
+   "Renaissance Vox"
+  ],
+  "slots": [
+   {
+    "pos": 1464757,
+    "slot": 34,
+    "plugin": "NS1",
+    "id": "ksWVANS1CPUUXPst",
+    "size": 3952,
+    "flag": 65535,
+    "preset_file": "presets_Vocal_Bus_NS1_0x1659b5.xml",
+    "preset_name": "",
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1468716,
+    "slot": 19,
+    "plugin": "EQ3 7-Band",
+    "id": "Digi47e37esrelck",
+    "size": 1066,
+    "flag": 26,
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1469789,
+    "slot": 12,
+    "plugin": "DeEsser",
+    "id": "ksWVDESRFUCUXPst",
+    "size": 1336,
+    "flag": 65535,
+    "preset_file": "presets_Vocal_Bus_DeEsser_0x166d5d.xml",
+    "preset_name": "",
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1471132,
+    "slot": 23,
+    "plugin": "Inf EQ",
+    "id": "SlDgInfEInfEenck",
+    "size": 69458,
+    "flag": 5,
+    "preset_name": "11. Effects/SmartPhone 1",
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1540597,
+    "slot": 9,
+    "plugin": "CLA-2A",
+    "id": "ksWVLA2ANC4UXPst",
+    "size": 6030,
+    "flag": 65535,
+    "preset_file": "presets_Vocal_Bus_CLA-2A_0x1781f5.xml",
+    "preset_name": "Start Me Up",
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1546634,
+    "slot": 8,
+    "plugin": "C4",
+    "id": "ksWVRMBCFGSUXPst",
+    "size": 1858,
+    "flag": 18,
+    "preset_file": "presets_Vocal_Bus_C4_0x17998a.xml",
+    "preset_name": "",
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1548499,
+    "slot": 38,
+    "plugin": "RCompressor",
+    "id": "ksWVARCSWTEUXPst",
+    "size": 1586,
+    "flag": 65535,
+    "preset_file": "presets_Vocal_Bus_RCompressor_0x17a0d3.xml",
+    "preset_name": "Bainz Vocal Pre",
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1550092,
+    "slot": 29,
+    "plugin": "Maag EQ4",
+    "id": "brwxMEQ4RTSTbxck",
+    "size": 750,
+    "flag": 22,
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1550849,
+    "slot": 33,
+    "plugin": "Noveltech Vocal Enhancer",
+    "id": "brwxNTVERTSTbxck",
+    "size": 806,
+    "flag": 19,
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1551662,
+    "slot": 41,
+    "plugin": "RVox",
+    "id": "ksWVRVOXOZXUXPst",
+    "size": 1277,
+    "flag": 65535,
+    "preset_file": "presets_Vocal_Bus_RVox_0x17ad2e.xml",
+    "preset_name": "",
+    "bypass_byte": 90
+   }
+  ],
+  "routes": [
+   [
+    "0x166794",
+    []
+   ],
+   [
+    "0x166bc5",
+    []
+   ],
+   [
+    "0x167104",
+    []
+   ],
+   [
+    "0x17805d",
+    []
+   ],
+   [
+    "0x1797f2",
+    []
+   ],
+   [
+    "0x179f3b",
+    []
+   ],
+   [
+    "0x17a574",
+    []
+   ],
+   [
+    "0x17a869",
+    []
+   ],
+   [
+    "0x17ab96",
+    []
+   ],
+   [
+    "0x17b09a",
+    []
+   ],
+   [
+    "0x17b36f",
+    [
+     "ALL VOCALS"
+    ]
+   ],
+   [
+    "0x17ba14",
+    [
+     "Hall"
+    ]
+   ],
+   [
+    "0x17c0b1",
+    [
+     "Rap Plate"
+    ]
+   ],
+   [
+    "0x17c753",
+    [
+     "1/4 Delay"
+    ]
+   ],
+   [
+    "0x17cdf5",
+    [
+     "1/8"
+    ]
+   ],
+   [
+    "0x17d491",
+    [
+     "SLAP DELAY"
+    ]
+   ],
+   [
+    "0x17dca9",
+    [
+     "Bus 5-6"
+    ]
+   ],
+   [
+    "0x17e7c2",
+    [
+     "ALL VOCALS"
+    ]
+   ],
+   [
+    "0x17e81c",
+    [
+     "Hall"
+    ]
+   ],
+   [
+    "0x17e870",
+    [
+     "Rap Plate"
+    ]
+   ],
+   [
+    "0x17e8c9",
+    [
+     "1/4 Delay"
+    ]
+   ],
+   [
+    "0x17e922",
+    [
+     "1/8"
+    ]
+   ],
+   [
+    "0x17e975",
+    [
+     "SLAP DELAY"
+    ]
+   ],
+   [
+    "0x17e9cf",
+    [
+     "Bus 5-6"
+    ]
+   ]
+  ],
+  "current_name": "Vocal Bus",
+  "output": [
+   [
+    [
+     "eM",
+     "ALL VOCALS"
+    ],
+    -144.0
+   ],
+   [
+    [
+     "Hall"
+    ],
+    -144.0
+   ],
+   [
+    [
+     "Rap Plate"
+    ],
+    -144.0
+   ],
+   [
+    [
+     "rx",
+     "1/4 Delay"
+    ],
+    -144.0
+   ],
+   [
+    [
+     "1/8"
+    ],
+    -144.0
+   ],
+   [
+    [
+     "SLAP DELAY"
+    ],
+    -144.0
+   ],
+   [
+    [
+     "Bus 5-6"
+    ],
+    -144.0
+   ]
+  ],
+  "sends": []
+ },
+ {
+  "kind": "Aux/other",
+  "pos": 1567804,
+  "end": 1591127,
+  "name": "PARALLEL COMPRESSION",
+  "waves_xml_plugins": [
+   "CLA-76",
+   "L1",
+   "CLA-2A",
+   "CLA-2A"
+  ],
+  "slots": [
+   {
+    "pos": 1568034,
+    "slot": 47,
+    "plugin": "Trim",
+    "id": "DigiTrimTR11All ",
+    "size": 538,
+    "flag": 15,
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1568580,
+    "slot": 10,
+    "plugin": "CLA-76",
+    "id": "ksWV117698EUXPst",
+    "size": 2822,
+    "flag": 65535,
+    "preset_file": "presets_PARALLEL_COMPRESSION_CLA-76_0x17ef44.xml",
+    "preset_name": "Start Me Up",
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1571409,
+    "slot": 25,
+    "plugin": "L1 limiter",
+    "id": "ksWVL1  N3EUXPst",
+    "size": 1314,
+    "flag": 65535,
+    "preset_file": "presets_PARALLEL_COMPRESSION_L1_limiter_0x17fa51.xml",
+    "preset_name": "",
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1572766,
+    "slot": 9,
+    "plugin": "CLA-2A",
+    "id": "ksWVLA2ANC4UXPst",
+    "size": 6029,
+    "flag": 65535,
+    "preset_file": "presets_PARALLEL_COMPRESSION_CLA-2A_0x17ff9e.xml",
+    "preset_name": "Start Me Up",
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1578802,
+    "slot": 9,
+    "plugin": "CLA-2A",
+    "id": "ksWVLA2ANC4UXPst",
+    "size": 6030,
+    "flag": 65535,
+    "preset_file": "presets_PARALLEL_COMPRESSION_CLA-2A_0x181732.xml",
+    "preset_name": "Start Me Up",
+    "bypass_byte": 90
+   }
+  ],
+  "routes": [
+   [
+    "0x17edab",
+    []
+   ],
+   [
+    "0x17f8b9",
+    []
+   ],
+   [
+    "0x17fde2",
+    []
+   ],
+   [
+    "0x18159a",
+    []
+   ],
+   [
+    "0x182d2f",
+    []
+   ],
+   [
+    "0x18303a",
+    [
+     "ALL VOCALS"
+    ]
+   ],
+   [
+    "0x184589",
+    [
+     "ALL VOCALS"
+    ]
+   ]
+  ],
+  "current_name": "PARALLEL COMPRESSION",
+  "output": [
+   [
+    [
+     "eM",
+     "ALL VOCALS"
+    ],
+    -144.0
+   ]
+  ],
+  "sends": []
+ },
+ {
+  "kind": "VCA",
+  "pos": 1591127,
+  "end": 1591855,
+  "name": "LEAD GROUP A  VCA",
+  "waves_xml_plugins": [],
+  "slots": [],
+  "routes": [],
+  "current_name": "LEAD GROUP A  VCA",
+  "output": [],
+  "sends": []
+ },
+ {
+  "kind": "Aux/other",
+  "pos": 1591855,
+  "end": 1685236,
+  "name": "DOUBLE A",
+  "waves_xml_plugins": [
+   "NS1",
+   "DeEsser",
+   "CLA-2A",
+   "C4",
+   "RComp"
+  ],
+  "slots": [
+   {
+    "pos": 1592064,
+    "slot": 34,
+    "plugin": "NS1",
+    "id": "ksWVANS1CPUUXPst",
+    "size": 3952,
+    "flag": 65535,
+    "preset_file": "presets_DOUBLE_A_NS1_0x184b00.xml",
+    "preset_name": "",
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1596023,
+    "slot": 19,
+    "plugin": "EQ3 7-Band",
+    "id": "Digi47e37esrelck",
+    "size": 1066,
+    "flag": 26,
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1597096,
+    "slot": 12,
+    "plugin": "DeEsser",
+    "id": "ksWVDESRFUCUXPst",
+    "size": 1319,
+    "flag": 65535,
+    "preset_file": "presets_DOUBLE_A_DeEsser_0x185ea8.xml",
+    "preset_name": "",
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1598422,
+    "slot": 23,
+    "plugin": "Inf EQ",
+    "id": "SlDgInfEInfEenck",
+    "size": 69458,
+    "flag": 5,
+    "preset_name": "11. Effects/SmartPhone 1",
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1667887,
+    "slot": 9,
+    "plugin": "CLA-2A",
+    "id": "ksWVLA2ANC4UXPst",
+    "size": 6030,
+    "flag": 65535,
+    "preset_file": "presets_DOUBLE_A_CLA-2A_0x19732f.xml",
+    "preset_name": "Start Me Up",
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1673924,
+    "slot": 8,
+    "plugin": "C4",
+    "id": "ksWVRMBCFGSUXPst",
+    "size": 1888,
+    "flag": 65535,
+    "preset_file": "presets_DOUBLE_A_C4_0x198ac4.xml",
+    "preset_name": "Pensado Vocal",
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1675819,
+    "slot": 38,
+    "plugin": "RCompressor",
+    "id": "ksWVARCSWTEUXPst",
+    "size": 1586,
+    "flag": 65535,
+    "preset_file": "presets_DOUBLE_A_RCompressor_0x19922b.xml",
+    "preset_name": "Bainz Vocal Pre",
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1677412,
+    "slot": 29,
+    "plugin": "Maag EQ4",
+    "id": "brwxMEQ4RTSTbxck",
+    "size": 750,
+    "flag": 22,
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1678169,
+    "slot": 33,
+    "plugin": "Noveltech Vocal Enhancer",
+    "id": "brwxNTVERTSTbxck",
+    "size": 806,
+    "flag": 19,
+    "bypass_byte": 90
+   }
+  ],
+  "routes": [
+   [
+    "0x1858df",
+    []
+   ],
+   [
+    "0x185d10",
+    []
+   ],
+   [
+    "0x18623e",
+    []
+   ],
+   [
+    "0x197197",
+    []
+   ],
+   [
+    "0x19892c",
+    []
+   ],
+   [
+    "0x199093",
+    []
+   ],
+   [
+    "0x1996cc",
+    []
+   ],
+   [
+    "0x1999c1",
+    []
+   ],
+   [
+    "0x199cee",
+    []
+   ],
+   [
+    "0x199fd5",
+    [
+     "ALL VOCALS"
+    ]
+   ],
+   [
+    "0x19b525",
+    [
+     "ALL VOCALS"
+    ]
+   ]
+  ],
+  "current_name": "DOUBLE A",
+  "output": [
+   [
+    [
+     "eM",
+     "ALL VOCALS"
+    ],
+    -144.0
+   ]
+  ],
+  "sends": []
+ },
+ {
+  "kind": "Audio",
+  "pos": 1685236,
+  "end": 1699225,
+  "name": "Audio 4",
+  "waves_xml_plugins": [
+   "SSLChannel"
+  ],
+  "slots": [
+   {
+    "pos": 1685444,
+    "slot": 6,
+    "plugin": "AutoTune",
+    "id": "AntrCoretmNRelck",
+    "size": 1788,
+    "flag": 65535,
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1687239,
+    "slot": 27,
+    "plugin": "Lo-Fi",
+    "id": "DigiLoFiltmoAll ",
+    "size": 554,
+    "flag": 11,
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1687800,
+    "slot": 45,
+    "plugin": "SSLChannel",
+    "id": "ksWVSLCHUEJOXPst",
+    "size": 1678,
+    "flag": 65535,
+    "preset_file": "presets_Audio_4_SSLChannel_0x19c0f8.xml",
+    "preset_name": "CLA Filter Vox 2",
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1689485,
+    "slot": 18,
+    "plugin": "EQ3 7-Band",
+    "id": "Digi47e37emrelck",
+    "size": 1066,
+    "flag": 4,
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1690576,
+    "slot": 5,
+    "plugin": "AutoPan",
+    "id": "TrLnAPanrtmselck",
+    "size": 834,
+    "flag": 0,
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1691435,
+    "slot": 51,
+    "plugin": "ValhallaVintageVerb",
+    "id": "oDinvee3jcabelck",
+    "size": 1343,
+    "flag": 28,
+    "bypass_byte": 90
+   }
+  ],
+  "routes": [
+   [
+    "0x19bd2f",
+    []
+   ],
+   [
+    "0x19bf60",
+    []
+   ],
+   [
+    "0x19c5f5",
+    []
+   ],
+   [
+    "0x19ca26",
+    []
+   ],
+   [
+    "0x19cd81",
+    []
+   ],
+   [
+    "0x19d2d9",
+    []
+   ],
+   [
+    "0x19d5d2",
+    [
+     "LIB"
+    ]
+   ],
+   [
+    "0x19eb13",
+    [
+     "LIB"
+    ]
+   ]
+  ],
+  "current_name": "HookAdlibs",
+  "output": [
+   [
+    [
+     "EI",
+     "LIB"
+    ],
+    -144.0
+   ]
+  ],
+  "sends": []
+ },
+ {
+  "kind": "Aux/other",
+  "pos": 1699225,
+  "end": 1789900,
+  "name": "LIB",
+  "waves_xml_plugins": [
+   "DeEsser",
+   "CLA-2A",
+   "C4",
+   "RComp"
+  ],
+  "slots": [
+   {
+    "pos": 1699429,
+    "slot": 19,
+    "plugin": "EQ3 7-Band",
+    "id": "Digi47e37esrelck",
+    "size": 1066,
+    "flag": 26,
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1700502,
+    "slot": 12,
+    "plugin": "DeEsser",
+    "id": "ksWVDESRFUCUXPst",
+    "size": 1336,
+    "flag": 65535,
+    "preset_file": "presets_LIB_DeEsser_0x19f296.xml",
+    "preset_name": "",
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1701845,
+    "slot": 23,
+    "plugin": "Inf EQ",
+    "id": "SlDgInfEInfEenck",
+    "size": 69458,
+    "flag": 5,
+    "preset_name": "11. Effects/SmartPhone 1",
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1771310,
+    "slot": 9,
+    "plugin": "CLA-2A",
+    "id": "ksWVLA2ANC4UXPst",
+    "size": 6030,
+    "flag": 65535,
+    "preset_file": "presets_LIB_CLA-2A_0x1b072e.xml",
+    "preset_name": "Start Me Up",
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1777347,
+    "slot": 8,
+    "plugin": "C4",
+    "id": "ksWVRMBCFGSUXPst",
+    "size": 1888,
+    "flag": 65535,
+    "preset_file": "presets_LIB_C4_0x1b1ec3.xml",
+    "preset_name": "Pensado Vocal",
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1779242,
+    "slot": 38,
+    "plugin": "RCompressor",
+    "id": "ksWVARCSWTEUXPst",
+    "size": 1607,
+    "flag": 65535,
+    "preset_file": "presets_LIB_RCompressor_0x1b262a.xml",
+    "preset_name": "Bainz Vocal Pre",
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1780856,
+    "slot": 29,
+    "plugin": "Maag EQ4",
+    "id": "brwxMEQ4RTSTbxck",
+    "size": 750,
+    "flag": 22,
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1781613,
+    "slot": 32,
+    "plugin": "Mod Delay III",
+    "id": "Avidmdl3xss3MD_3",
+    "size": 671,
+    "flag": 21,
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1782291,
+    "slot": 51,
+    "plugin": "ValhallaVintageVerb",
+    "id": "oDinvee3jcabelck",
+    "size": 1357,
+    "flag": 65535,
+    "bypass_byte": 90
+   }
+  ],
+  "routes": [
+   [
+    "0x19f0fe",
+    []
+   ],
+   [
+    "0x19f63d",
+    []
+   ],
+   [
+    "0x1b0596",
+    []
+   ],
+   [
+    "0x1b1d2b",
+    []
+   ],
+   [
+    "0x1b2492",
+    []
+   ],
+   [
+    "0x1b2ae0",
+    []
+   ],
+   [
+    "0x1b2dd5",
+    []
+   ],
+   [
+    "0x1b307b",
+    []
+   ],
+   [
+    "0x1b35cf",
+    []
+   ],
+   [
+    "0x1b38b6",
+    [
+     "ALL VOCALS"
+    ]
+   ],
+   [
+    "0x1b4e01",
+    [
+     "ALL VOCALS"
+    ]
+   ]
+  ],
+  "current_name": "LIB",
+  "output": [
+   [
+    [
+     "eM",
+     "ALL VOCALS"
+    ],
+    -144.0
+   ]
+  ],
+  "sends": []
+ },
+ {
+  "kind": "Aux/other",
+  "pos": 1789900,
+  "end": 1880616,
+  "name": "EFXX",
+  "waves_xml_plugins": [
+   "DeEsser",
+   "CLA-2A",
+   "C4",
+   "RComp",
+   "S1 Imager"
+  ],
+  "slots": [
+   {
+    "pos": 1790105,
+    "slot": 19,
+    "plugin": "EQ3 7-Band",
+    "id": "Digi47e37esrelck",
+    "size": 1066,
+    "flag": 26,
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1791178,
+    "slot": 12,
+    "plugin": "DeEsser",
+    "id": "ksWVDESRFUCUXPst",
+    "size": 1319,
+    "flag": 65535,
+    "preset_file": "presets_EFXX_DeEsser_0x1b54ca.xml",
+    "preset_name": "",
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1792504,
+    "slot": 23,
+    "plugin": "Inf EQ",
+    "id": "SlDgInfEInfEenck",
+    "size": 69458,
+    "flag": 5,
+    "preset_name": "11. Effects/SmartPhone 1",
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1861969,
+    "slot": 9,
+    "plugin": "CLA-2A",
+    "id": "ksWVLA2ANC4UXPst",
+    "size": 6030,
+    "flag": 65535,
+    "preset_file": "presets_EFXX_CLA-2A_0x1c6951.xml",
+    "preset_name": "Start Me Up",
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1868006,
+    "slot": 8,
+    "plugin": "C4",
+    "id": "ksWVRMBCFGSUXPst",
+    "size": 1888,
+    "flag": 65535,
+    "preset_file": "presets_EFXX_C4_0x1c80e6.xml",
+    "preset_name": "Pensado Vocal",
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1869901,
+    "slot": 38,
+    "plugin": "RCompressor",
+    "id": "ksWVARCSWTEUXPst",
+    "size": 1586,
+    "flag": 65535,
+    "preset_file": "presets_EFXX_RCompressor_0x1c884d.xml",
+    "preset_name": "Bainz Vocal Pre",
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1871494,
+    "slot": 29,
+    "plugin": "Maag EQ4",
+    "id": "brwxMEQ4RTSTbxck",
+    "size": 750,
+    "flag": 22,
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1872251,
+    "slot": 33,
+    "plugin": "Noveltech Vocal Enhancer",
+    "id": "brwxNTVERTSTbxck",
+    "size": 806,
+    "flag": 19,
+    "bypass_byte": 90
+   },
+   {
+    "pos": 1873064,
+    "slot": 42,
+    "plugin": "S1 Imager",
+    "id": "ksWVSHUFPUJUXPst",
+    "size": 1299,
+    "flag": 65535,
+    "preset_file": "presets_EFXX_S1_Imager_0x1c94a8.xml",
+    "preset_name": "",
+    "bypass_byte": 90
+   }
+  ],
+  "routes": [
+   [
+    "0x1b5332",
+    []
+   ],
+   [
+    "0x1b5860",
+    []
+   ],
+   [
+    "0x1c67b9",
+    []
+   ],
+   [
+    "0x1c7f4e",
+    []
+   ],
+   [
+    "0x1c86b5",
+    []
+   ],
+   [
+    "0x1c8cee",
+    []
+   ],
+   [
+    "0x1c8fe3",
+    []
+   ],
+   [
+    "0x1c9310",
+    []
+   ],
+   [
+    "0x1c982a",
+    []
+   ],
+   [
+    "0x1c9b11",
+    [
+     "ALL VOCALS"
+    ]
+   ],
+   [
+    "0x1cb05d",
+    [
+     "ALL VOCALS"
+    ]
+   ]
+  ],
+  "current_name": "EFXX",
+  "output": [
+   [
+    [
+     "eM",
+     "ALL VOCALS"
+    ],
+    -144.0
+   ]
+  ],
+  "sends": []
+ }
+]

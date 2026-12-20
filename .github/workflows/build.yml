@@ -1,0 +1,78 @@
+name: Cash VST
+
+on:
+  push:
+    branches: [ main, master, "cursor/**" ]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  macos:
+    name: macOS Universal VST3/AU
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure
+        run: |
+          cmake -B build -G Xcode \
+            -DCMAKE_OSX_ARCHITECTURES="arm64;x86_64" \
+            -DCMAKE_OSX_DEPLOYMENT_TARGET=11.0 \
+            -DCASH_BUILD_TESTS=ON
+      - name: Build
+        run: cmake --build build --config Release --parallel
+      - name: Test
+        run: ctest --test-dir build -C Release --output-on-failure
+      - name: Package
+        run: |
+          mkdir -p dist/macos
+          find build -name "*.vst3" -o -name "*.component" | while read -r plugin; do
+            cp -R "$plugin" dist/macos/
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cash-macos-universal
+          path: dist/macos
+
+  windows:
+    name: Windows x64 VST3
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure
+        run: cmake -B build -G "Visual Studio 17 2022" -A x64 -DCASH_BUILD_TESTS=ON
+      - name: Build
+        run: cmake --build build --config Release --parallel
+      - name: Test
+        run: ctest --test-dir build -C Release --output-on-failure
+      - name: Package
+        shell: bash
+        run: |
+          mkdir -p dist/windows
+          find build -name "*.vst3" -print0 | xargs -0 -I{} cp -R "{}" dist/windows/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cash-windows-x64
+          path: dist/windows
+
+  aax:
+    name: Optional AAX
+    if: ${{ secrets.AAX_SDK_URL != '' }}
+    strategy:
+      matrix:
+        os: [macos-14, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch AAX SDK
+        shell: bash
+        env:
+          AAX_SDK_URL: ${{ secrets.AAX_SDK_URL }}
+        run: |
+          curl -L "$AAX_SDK_URL" -o aax-sdk.zip
+          cmake -E tar xf aax-sdk.zip
+          echo "AAX_SDK_PATH=$PWD/AAX_SDK" >> "$GITHUB_ENV"
+      - name: Build AAX
+        shell: bash
+        run: |
+          cmake -B build-aax -DCASH_AAX_SDK_PATH="$AAX_SDK_PATH" -DCASH_BUILD_TESTS=OFF
+          cmake --build build-aax --config Release --parallel
